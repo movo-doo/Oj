@@ -5494,6 +5494,31 @@
           "V-Mag": "11.2"
         }
       }
+    },
+    {
+      "file": "C 31 IC 405 Sharpless 229 Flaming Star Reflection Nebula 2026-12-17 2hr 23min.jpg",
+      "categories": [
+        "Caldwell",
+        "IC",
+        "Sharpless",
+        "Nebulae",
+        "Nebulae Reflection",
+        "Stars"
+      ],
+      "info": {
+        "identifiers": {
+          "Caldwell": "C 31",
+          "IC": "IC 405",
+          "Sharpless": "SHARPLESS 229"
+        },
+        "extended_info": {
+          "Type": "Neb",
+          "Coordinates": "05:16:29.48 +34:21:22.2",
+          "Constellation": "Auriga",
+          "Axis": "50.00 30.00",
+          "Common names": "Flaming Star Nebula"
+        }
+      }
     }
   ]
 }
