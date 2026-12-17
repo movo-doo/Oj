@@ -3774,30 +3774,6 @@
       }
     },
     {
-      "file": "C 31 IC 405 Sharpless 229 Flaming Star Reflection Nebula 2025-08-24 22 min.jpg",
-      "categories": [
-        "Caldwell",
-        "IC",
-        "Sharpless",
-        "Nebulae",
-        "Nebulae Reflection"
-      ],
-      "info": {
-        "identifiers": {
-          "Caldwell": "C 31",
-          "IC": "IC 405",
-          "Sharpless": "SHARPLESS 229"
-        },
-        "extended_info": {
-          "Type": "Neb",
-          "Coordinates": "05:16:29.48 +34:21:22.2",
-          "Constellation": "Auriga",
-          "Axis": "50.00 30.00",
-          "Common names": "Flaming Star Nebula"
-        }
-      }
-    },
-    {
       "file": "C 33 NGC 6992 Eastern Veil Emission Nebula 2024-08-21 45 min.jpg",
       "categories": [
         "Caldwell",
@@ -5502,8 +5478,7 @@
         "IC",
         "Sharpless",
         "Nebulae",
-        "Nebulae Reflection",
-        "Stars"
+        "Nebulae Reflection"
       ],
       "info": {
         "identifiers": {
